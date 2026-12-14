@@ -6,5 +6,20 @@ default — product, background, angle, lens, lighting, style, prop — plus a
 negative prompt, so a seller swaps only the bracketed product details.
 Includes one filled example (a matte sage ceramic mug).
 
+## How to use it
+
+1. Copy the FORMULA line into any image tool.
+2. Swap only the bracketed slots: name your product's material, colour and
+   key detail, and keep or change each locked photographic default
+   (background, angle, lens, lighting, style, prop).
+3. Keep the negative line — it blocks hands, clutter, glare and warped logos.
+
+The EXAMPLE line shows the same slots resolved for one specific product
+(a matte sage ceramic mug), so you can see exactly what a filled-in
+formula looks like before adapting it to your own listing.
+
+## Run it
+
 Run `python3 main.py`; it writes the formula to `/output/entry.txt`
-(under 120 words, under the 780-character gate).
+(110 words, 760 characters — under the 120-word and 780-character gates).
+No dependencies; Python 3 standard library only.

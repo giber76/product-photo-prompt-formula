@@ -13,6 +13,8 @@ ENTRY = (
     "style, no prop; no hands, clutter or glare."
 )
 
+assert len(ENTRY) <= 780 and len(ENTRY.split()) < 120, "entry over gate limits"
+
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
     f.write(ENTRY)
